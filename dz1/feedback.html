@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебная форма обратной связи на личной странице студента ВШЭ.">
+  <title>Обратная связь · Я — студент ВШЭ</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#content">Перейти к содержимому</a>
+  <header class="site-header"><a class="brand" href="index.html">ВЛАДИМИР <span>/ ВШЭ</span></a><nav aria-label="Главная навигация"><a href="index.html">Главная</a><a href="index.html#study">Учёба</a><a href="feedback.html" aria-current="page">Обратная связь</a></nav></header>
+  <main id="content">
+    <header class="page-intro"><p class="eyebrow">Общение</p><h1>Давай на связи.</h1><p class="lead">Вопрос об учёбе, идея проекта или просто привет — оставь сообщение в форме.</p></header>
+    <div class="form-layout">
+      <section aria-labelledby="form-title"><h2 id="form-title">Обратная связь</h2><p>Поля со звёздочкой обязательны. Это демонстрационная форма — данные не отправляются и не сохраняются.</p>
+        <form id="feedback" action="feedback.html#result" method="get">
+          <fieldset><legend>О тебе</legend>
+            <label for="name">Имя *</label><input id="name" name="name" type="text" placeholder="Как к тебе обращаться" autocomplete="given-name" required maxlength="60">
+            <label for="email">Электронная почта *</label><input id="email" name="email" type="email" placeholder="student@example.com" autocomplete="email" required>
+            <label for="phone">Телефон</label><input id="phone" name="phone" type="tel" placeholder="+7 999 123-45-67" autocomplete="tel">
+            <div class="columns"><div><label for="course">Курс</label><input id="course" name="course" type="number" min="1" max="6" value="1"></div><div><label for="date">Удобная дата встречи</label><input id="date" name="date" type="date"></div></div>
+            <label for="program">Направление или интерес</label><input id="program" name="program" list="programs" placeholder="Выбери или впиши своё"><datalist id="programs"><option value="Прикладная математика"><option value="Программирование"><option value="Анализ данных"><option value="Веб-разработка"></datalist>
+          </fieldset>
+          <fieldset><legend>Сообщение</legend>
+            <label for="topic">Тема *</label><select id="topic" name="topic" required><option value="">Выбери тему</option><optgroup label="Учёба"><option value="question">Вопрос по занятиям</option><option value="materials">Обмен материалами</option></optgroup><optgroup label="Совместная работа"><option value="project">Предложение проекта</option><option value="other">Другое</option></optgroup></select>
+            <p id="contact-label">Как удобнее связаться?</p><div class="choices" role="group" aria-labelledby="contact-label"><label><input type="radio" name="contact" value="email" checked> По почте</label><label><input type="radio" name="contact" value="phone"> По телефону</label></div>
+            <p id="interests-label">Что тебе интересно?</p><div class="choices" role="group" aria-labelledby="interests-label"><label><input type="checkbox" name="interest" value="math"> Математика</label><label><input type="checkbox" name="interest" value="code"> Программирование</label><label><input type="checkbox" name="interest" value="data"> Данные</label></div>
+            <label for="message">Текст сообщения *</label><textarea id="message" name="message" rows="6" minlength="10" maxlength="1500" placeholder="Напиши хотя бы 10 символов" required></textarea>
+            <label for="interest">Насколько тебе интересна идея совместного проекта?</label><input id="interest" name="projectInterest" type="range" min="1" max="10" value="5"><p class="quiet">Твоя оценка — <output id="rating" for="interest">5</output> из 10.</p>
+            <label for="file">Материалы к проекту</label><input id="file" name="attachment" type="file" accept=".pdf,.txt,.png,.jpg,.jpeg"><small>Файл можно выбрать для демонстрации поля, загрузка на сервер не выполняется.</small>
+          </fieldset>
+          <label class="consent"><input type="checkbox" name="consent" required> Я понимаю, что это учебная форма без отправки данных. *</label>
+          <div class="actions"><button type="submit">Проверить сообщение</button><button type="reset" class="secondary">Очистить</button></div>
+          <p id="result" class="result" role="status" aria-live="polite"></p>
+        </form>
+        <noscript><p>Для локальной проверки сообщения включи JavaScript. На этом статическом сайте нет сервера для приёма сообщений.</p></noscript>
+      </section>
+      <aside class="note"><h2>О чём можно написать</h2><ul><li>Предложить учебный проект.</li><li>Обсудить сложную задачу.</li><li>Поделиться полезным материалом.</li><li>Оставить отзыв о странице.</li></ul><details><summary>Куда попадёт сообщение?</summary><p>Никуда. Кнопка проверяет обязательные поля и показывает подтверждение на этой странице. Настоящая отправка потребовала бы серверной части.</p></details><p><a href="index.html">Вернуться на главную</a></p><button id="open-note" type="button" class="secondary">Об учебном проекте</button></aside>
+    </div>
+    <dialog id="project-note" aria-labelledby="dialog-title"><h2 id="dialog-title">Первый сайт</h2><p>Сайт создан для ДЗ1 по веб-программированию. Он состоит из двух статических HTML-страниц и размещён на GitHub Pages.</p><form method="dialog"><button>Закрыть</button></form></dialog>
+  </main>
+  <footer><p>© 2026 Владимир · Я — студент ВШЭ</p><nav aria-label="Навигация в подвале"><a href="index.html">Главная</a><a href="#top">Наверх</a><a href="https://github.com/OwnerWorld666/dz_web">Код проекта</a></nav><address>Автор учебного проекта — <a href="https://github.com/OwnerWorld666">OwnerWorld666</a></address></footer>
+</body>
+</html>
