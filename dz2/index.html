@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Личная учебная страница студента ВШЭ. Учёба, интересы и первые веб-проекты.">
+  <base href="./">
+  <title>Я — студент ВШЭ · Владимир · ДЗ2</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Внутренние стили: локальные определения для главной страницы. -->
+  <style>
+    mark { background-color: #f5df99; padding: 0 .2em; }
+    .hero-tag { transform: rotate(-4deg); }
+    #about .chapter-mark { border-radius: 50%; }
+  </style>
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#content">Перейти к содержимому</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">ВЛАДИМИР <span>/ ВШЭ</span></a>
+    <nav aria-label="Главная навигация"><a href="index.html" aria-current="page">Главная</a><a href="#study">Учёба</a><a href="feedback.html">Обратная связь</a></nav>
+  </header>
+  <main id="content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow" style="letter-spacing: .16em;">Личная страница · ДЗ2 / CSS</p>
+        <h1 id="hero-title">Я — студент<br><span>ВШЭ.</span></h1>
+        <p class="lead">Привет! Я Владимир. Учусь разбираться в сложных задачах, писать код и превращать идеи в работающие проекты.</p>
+        <a class="button" href="feedback.html">Написать мне</a>
+        <p class="quiet" style="max-width: 32ch;">Математика, программирование и немного студенческой жизни.</p>
+      </div>
+      <figure class="hero-art">
+        <span class="hero-tag">В процессе роста ↗</span>
+        <picture><source srcset="assets/student.svg" type="image/svg+xml"><img src="assets/student.svg" width="640" height="480" alt="Иллюстрация рабочего стола студента с ноутбуком, книгами и чашкой"></picture>
+        <figcaption>Место, где задача постепенно превращается в решение.</figcaption>
+      </figure>
+    </section>
+    <hr>
+    <section id="about">
+      <p class="eyebrow">Знакомство</p><h2>Учусь думать и пробовать</h2>
+      <div class="columns">
+        <article>
+          <h3>Обо мне</h3>
+          <p class="about-text"><span class="chapter-mark" aria-hidden="true">ВШЭ</span>Я студент <abbr title="Национальный исследовательский университет «Высшая школа экономики»">НИУ ВШЭ</abbr>. Мне интересно, как математические идеи помогают понимать данные, а программирование — проверять гипотезы на практике.</p>
+          <p>В учёбе для меня важны <strong>понимание материала</strong> и <em>самостоятельная практика</em>. Стараюсь <mark>разбираться в причинах</mark>, задавать вопросы и доводить начатое до результата.</p>
+          <p>Мой небольшой принцип — <q>сначала понять задачу, потом писать код</q>. Иногда помогает просто <i>переключить внимание</i> и вернуться к решению позже.</p>
+          <blockquote><p>Учёба — это возможность каждый день узнавать что-то новое.</p><cite>Моя заметка о студенческой жизни</cite></blockquote>
+        </article>
+        <aside class="note" aria-labelledby="facts-title">
+          <h3 id="facts-title">Коротко</h3>
+          <dl><dt>Университет</dt><dd>Высшая школа экономики</dd><dt>Интересы</dt><dd>Математика, анализ данных, веб-разработка</dd><dt>Этот проект</dt><dd><data value="2">Домашнее задание № 2 · CSS</data></dd></dl>
+          <p><small>Страница обновлена <time datetime="2026-12-11">11 декабря 2026 года</time>.</small></p>
+          <a href="https://www.hse.ru/" target="_blank" rel="noopener noreferrer">Сайт университета</a>
+        </aside>
+      </div>
+    </section>
+    <section id="study">
+      <p class="eyebrow">Учёба</p><h2>Из чего складывается мой день</h2>
+      <div class="columns">
+        <article><h3>Что мне интересно</h3><ul class="interests"><li><b>Математика</b> — искать закономерности и доказывать утверждения.</li><li><b>Программирование</b> — разбивать большую задачу на маленькие шаги.</li><li><b>Анализ данных</b> — проверять выводы, а не полагаться на первое впечатление.</li></ul></article>
+        <article><h3>Как готовлюсь к занятиям</h3><ol class="study-steps"><li>Смотрю материалы лекции.</li><li>Разбираю примеры с семинара.</li><li>Решаю задачи самостоятельно.</li><li>Проверяю результат и исправляю ошибки.</li></ol></article>
+      </div>
+      <div class="table-wrap"><table>
+        <caption>Пример учебного дня <small>— иллюстрация, не официальное расписание</small></caption>
+        <colgroup><col class="time-col"><col><col></colgroup>
+        <thead><tr><th scope="col">Время</th><th scope="col">Занятие</th><th scope="col">Формат</th></tr></thead>
+        <tbody><tr><th scope="row">09:30</th><td>Математика</td><td>Лекция</td></tr><tr><th scope="row">11:10</th><td>Программирование</td><td>Семинар</td></tr><tr><th scope="row">14:00</th><td>Работа над проектом</td><td>Самостоятельно</td></tr></tbody>
+        <tfoot><tr><td colspan="3">После занятий — отдых, прогулка и время на свои интересы.</td></tr></tfoot>
+      </table></div>
+      <article class="practice"><h3>Мои первые шаги в веб-разработке</h3>
+        <p>На занятиях я знакомлюсь с <dfn>HTML</dfn> — языком разметки веб-страниц. Структуру задают теги, а внешний вид задают каскадные таблицы стилей — <dfn lang="en">Cascading Style Sheets</dfn>. В ДЗ2 я оформил обе страницы с помощью CSS.</p>
+        <section><h4>От структуры к оформлению</h4><p>У проекта две связанные страницы. Главная рассказывает обо мне, а вторая позволяет заполнить форму обратной связи.</p>
+          <section><h5>Что уже получается</h5><p>Добавлять заголовки, ссылки, изображения, таблицы и поля ввода. Теперь — подбирать шрифты, управлять отступами и адаптировать блоки к ширине экрана.</p>
+            <section><h6>Заметка для себя</h6><p><s>Сделать всё с первого раза.</s> <ins>Проверять страницу после каждого изменения.</ins></p></section>
+          </section>
+        </section>
+        <details><summary>Посмотреть небольшой пример HTML</summary><pre><code>&lt;h1&gt;Я — студент ВШЭ&lt;/h1&gt;
+&lt;p&gt;Это моя первая страница.&lt;/p&gt;</code></pre><p>Сохранить файл можно сочетанием <kbd>Ctrl</kbd> + <kbd>S</kbd>. После проверки браузер показывает результат — <samp>страница загружена</samp>.</p></details>
+        <p>Даже в тексте задачи встречаются формулы — <var>x</var><sup>2</sup> + <var>y</var><sup>2</sup>. А после пары можно вспомнить, что H<sub>2</sub>O тоже помогает сосредоточиться.</p>
+      </article>
+    </section>
+    <section id="life">
+      <p class="eyebrow">Студенческая жизнь</p><h2>Между занятиями</h2>
+      <p>Университет — это ещё и общение, новые знакомства и совместная работа. Мне нравится идея учиться вместе и обмениваться решениями.</p>
+      <figure class="map-figure"><img src="assets/day.svg" alt="Схема дня с тремя областями: учёба, проекты и общение" width="600" height="180" usemap="#day-map"><map name="day-map"><area shape="rect" coords="0,0,200,180" href="#study" alt="Перейти к разделу об учёбе"><area shape="rect" coords="200,0,400,180" href="#media" alt="Перейти к материалам проекта"><area shape="rect" coords="400,0,600,180" href="feedback.html" alt="Открыть обратную связь"></map><figcaption>Три части студенческого дня. На каждую область схемы можно нажать.</figcaption></figure>
+      <p>Те же ссылки текстом — <a href="#study">учёба</a>, <a href="#media">проекты</a>, <a href="feedback.html">общение</a>.</p>
+    </section>
+    <section id="media">
+      <p class="eyebrow">Маленький проект</p><h2>Учебная медиазаметка</h2>
+      <p>Собрал небольшую анимацию о работе над заданием и короткий звуковой сигнал для начала перерыва.</p>
+      <div class="columns"><figure><video controls preload="metadata" width="640" height="360" poster="assets/poster.svg"><source src="assets/study.mp4" type="video/mp4"><track default kind="captions" src="assets/captions.vtt" srclang="ru" label="Русские субтитры">Ваш браузер не поддерживает видео. <a href="assets/study.mp4">Скачать ролик</a>.</video><figcaption>От идеи к готовому заданию. Учебная анимация.</figcaption></figure>
+      <article><h3>Время на перерыв</h3><audio controls preload="metadata"><source src="assets/break.wav" type="audio/wav">Ваш браузер не поддерживает аудио.</audio><p>Короткий сигнал из двух нот. Воспроизведение запускается вручную.</p><svg viewBox="0 0 240 60" width="240" height="60" role="img" aria-label="Условная звуковая волна"><path d="M0 30H35L45 10L55 50L65 20L75 40L85 30H115L125 5L135 55L145 15L155 45L165 30H240" fill="none" stroke="#174c94" stroke-width="3"/></svg></article></div>
+      <details><summary>Ещё несколько способов показать графику</summary>
+        <p class="graphic-note">Одна и та же небольшая схема встроена как объект и как отдельный документ.</p>
+        <object data="assets/day.svg" type="image/svg+xml" width="600" height="180"><param name="title" value="Студенческий день"><p><a href="assets/day.svg">Открыть схему дня</a></p></object>
+        <embed src="assets/day.svg" type="image/svg+xml" width="600" height="180" title="Схема студенческого дня">
+        <p>А этот значок нарисован на холсте с помощью JavaScript.</p><canvas id="notebook" width="300" height="130" role="img" aria-label="Рисунок открытой книги">Открытая книга — символ учёбы.</canvas>
+      </details>
+      <noscript><p>JavaScript отключён. Основное содержимое, ссылки и медиа доступны, рисунок на холсте не отображается.</p></noscript>
+    </section>
+    <section class="closing"><h2>Есть идея для совместного проекта?</h2><p>Можно обсудить учёбу, задать вопрос или предложить интересную задачу.</p><a class="button" href="feedback.html">Открыть форму</a></section>
+  </main>
+  <a class="back-top" href="#top"><span aria-hidden="true">↑</span><span class="visually-hidden">Вернуться наверх</span></a>
+  <footer><p>© 2026 Владимир · Я — студент ВШЭ</p><nav aria-label="Навигация в подвале"><a href="#top">Наверх</a><a href="feedback.html">Обратная связь</a><a href="../index.html">Все задания</a><a href="https://github.com/OwnerWorld666/dz_web/tree/main/dz2">Код ДЗ2</a></nav><small>Личный учебный сайт. Не является официальным сайтом университета.</small></footer>
+</body>
+</html>
