@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Я — студент ВШЭ · Владимир · ДЗ3</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@10.6.1/ol.css">
+  <link rel="stylesheet" href="campus.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/ol@10.6.1/dist/ol.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#content">Перейти к содержимому</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">ВЛАДИМИР <span>/ ВШЭ</span></a>
+    <nav aria-label="Главная навигация"><a href="#study">Учёба</a><a href="#campus">Карта</a><a href="#chat">Чат</a><a href="../dz2/feedback.html">Обратная связь</a></nav>
+  </header>
+  <main id="content">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Личная страница · ДЗ3 / JavaScript</p>
+        <h1>Я — студент <span>ВШЭ.</span></h1>
+        <p class="lead">Привет! Я Владимир. Изучаю математику, пишу код и пробую свои силы в веб-разработке.</p>
+        <div class="actions"><a class="button" href="#chat">Написать в чат</a><a class="map-link" href="#campus">Карта кампуса ↓</a></div>
+      </div>
+      <figure class="hero-art"><img src="assets/student.svg" width="640" height="480" alt="Ноутбук, книги и чашка на моём рабочем столе"></figure>
+    </section>
+    <hr>
+    <div class="campus-layout">
+      <section id="campus">
+        <p class="eyebrow">Москва · НИУ ВШЭ</p>
+        <h2>Карта кампуса</h2>
+        <div id="map" tabindex="0" aria-label="Карта Москвы с отметкой корпуса ВШЭ"></div>
+        <div class="location"><div><strong>Покровский бульвар, 11</strong><br><small>Москва, метро «Китай-город»</small></div><button id="center" type="button" class="secondary">К корпусу</button></div>
+        <p id="map-error" role="status" hidden>Карта недоступна. <a href="https://www.openstreetmap.org/?mlat=55.7536&amp;mlon=37.6486#map=16/55.7536/37.6486">Открыть в OpenStreetMap</a></p>
+      </section>
+      <section id="chat">
+        <p class="eyebrow">Виртуальный собеседник</p>
+        <h2>Чат со мной</h2>
+        <div class="chat-box">
+          <div class="profile"><span aria-hidden="true">В</span><strong>Владимир</strong><small>Автоответы</small></div>
+          <div id="messages" role="log" aria-label="Переписка" aria-live="polite"><div class="bubble">Привет! Спроси меня про учёбу, расписание или проекты. Можешь записать и голосовое.</div></div>
+          <form id="composer">
+            <div class="suggestions"><button type="button">Где ВШЭ?</button><button type="button">Расписание</button><button type="button">Проекты</button></div>
+            <div class="compose"><input id="text" placeholder="Сообщение…" aria-label="Сообщение" maxlength="1000" autocomplete="off"><button id="record" type="button" aria-label="Записать голосовое" title="Записать голосовое"><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/></svg></button><button id="send" aria-label="Отправить" title="Отправить" disabled>↑</button></div>
+            <div id="voice" hidden><audio id="preview" controls hidden></audio><div class="actions"><button type="button" id="stop">Остановить</button><button type="button" id="post" hidden>Отправить голосовое</button><button type="button" id="cancel" class="secondary">Отмена</button></div></div>
+            <div id="status" role="status"></div>
+          </form>
+        </div>
+        <small>Сообщения и записи остаются в этой вкладке до перезагрузки. Голосовые не расшифровываются.</small>
+      </section>
+    </div>
+    <noscript>Для карты и чата включи JavaScript.</noscript>
+    <hr>
+    <section id="study">
+      <p class="eyebrow">Учёба</p><h2>Из чего складывается мой день</h2>
+      <div class="columns">
+        <article><h3>Что мне интересно</h3><ul><li><b>Математика</b> — искать закономерности и доказывать утверждения.</li><li><b>Программирование</b> — разбивать большую задачу на маленькие шаги.</li><li><b>Анализ данных</b> — проверять выводы на практике.</li></ul></article>
+        <article><h3>Как готовлюсь к занятиям</h3><ol><li>Смотрю материалы лекции.</li><li>Разбираю примеры с семинара.</li><li>Решаю задачи самостоятельно.</li><li>Проверяю результат и исправляю ошибки.</li></ol></article>
+      </div>
+      <div class="table-wrap"><table><caption>Пример учебного дня <small>Неофициальное расписание</small></caption>
+        <thead><tr><th>Время</th><th>Занятие</th><th>Формат</th></tr></thead>
+        <tbody><tr><th>09:30</th><td>Математика</td><td>Лекция</td></tr><tr><th>11:10</th><td>Программирование</td><td>Семинар</td></tr><tr><th>14:00</th><td>Работа над проектом</td><td>Самостоятельно</td></tr></tbody>
+      </table></div>
+    </section>
+    <section id="media"><p class="eyebrow">Маленький проект</p><h2>Между занятиями</h2>
+      <div class="columns"><figure><video controls preload="metadata" width="640" height="360" poster="assets/poster.svg" src="assets/study.mp4"><track default kind="captions" src="assets/captions.vtt" srclang="ru" label="Русские субтитры"></video><figcaption>От идеи к готовому заданию. Учебная анимация.</figcaption></figure>
+      <article><h3>Время на перерыв</h3><audio controls preload="metadata" src="assets/break.wav"></audio><p>Короткий сигнал из двух нот. Когда долго сижу над задачей, иногда полезно встать, прогуляться и посмотреть на неё свежим взглядом.</p></article></div>
+    </section>
+  </main>
+  <footer><p>© 2026 Владимир · Я — студент ВШЭ</p><nav><a href="#top">Наверх</a><a href="../">Все задания</a><a href="https://github.com/OwnerWorld666/dz_web/tree/main/dz3">Код ДЗ3</a></nav></footer>
+</body>
+</html>

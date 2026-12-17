@@ -1,0 +1,55 @@
+[hidden] { display: none !important; }
+.hero { min-height: 0; padding-block: 36px 52px; }
+.hero h1 { font-size: clamp(44px, 5.5vw, 72px); }
+.hero h1 span { display: block; }
+.hero-art { max-width: 430px; }
+.actions { align-items: center; }
+.map-link { margin-left: 8px; font-size: 15px; }
+.campus-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 42px; margin: 46px 0; }
+.campus-layout section { min-width: 0; scroll-margin-top: 16px; }
+.campus-layout .eyebrow { margin-bottom: 10px; }
+#map, .chat-box { background: white; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+#map { height: 380px; position: relative; background: var(--soft); }
+#map .ol-control button { padding: 0; color: var(--ink); box-shadow: none; }
+#map .ol-zoom button { width: 34px; height: 34px; font-size: 20px; }
+#map .ol-attribution li { margin: 0; padding: 0; }
+.pin { position: relative; padding: 8px 14px; border-radius: 20px; margin-bottom: 9px; box-shadow: 0 2px 6px #173e3244; }
+.pin::after { content: ''; position: absolute; top: 100%; left: calc(50% - 8px); border: 8px solid transparent; border-top-color: var(--accent); }
+.location, .profile, .compose, .suggestions { display: flex; align-items: center; gap: 8px; }
+.location { justify-content: space-between; margin-top: 16px; line-height: 1.4; flex-wrap: wrap; }
+.location button, #voice button { padding: 9px 13px; }
+.profile { padding: 12px 16px; gap: 12px; border-bottom: 1px solid var(--line); }
+.profile span { border-radius: 50%; background: var(--accent); color: white; width: 36px; text-align: center; font: italic 22px/36px Georgia, serif; }
+.profile small { margin-left: auto; font-size: 12px; }
+#messages { height: 220px; overflow-y: auto; background: #eff3ea; padding: 16px; overscroll-behavior: contain; }
+.bubble { width: fit-content; max-width: 88%; background: white; font-size: 15px; line-height: 1.45; padding: 10px 14px; border-radius: 15px 15px 15px 3px; overflow-wrap: anywhere; }
+.bubble + .bubble { margin-top: 10px; }
+.mine { margin-left: auto; color: white; background: var(--accent); border-radius: 15px 15px 3px 15px; }
+#chat audio { display: block; width: 100%; margin: 0; }
+.mine:has(audio) { width: 100%; padding: 6px; }
+#composer { padding: 12px; }
+.suggestions { flex-wrap: wrap; margin-bottom: 12px; }
+.suggestions button { font-size: 12px; padding: 5px 10px; background: white; color: var(--accent); border: 1px solid var(--line); border-radius: 20px; }
+.suggestions button:hover, #record:hover { background: var(--soft); }
+.compose input { min-width: 0; font-size: 16px; border-radius: 12px; padding: 9px 12px; }
+.compose button { flex: 0 0 44px; height: 44px; padding: 0; border-radius: 50%; display: grid; place-items: center; font-size: 23px; }
+#record { background: white; color: var(--accent); border-color: var(--line); }
+#voice .actions, #status:not(:empty), #chat > small, #chat #preview { margin-top: 12px; }
+#status, #chat > small { display: block; font-size: 13px; line-height: 1.5; color: var(--muted); }
+#stop { background: #963b2a; border-color: #963b2a; }
+@media (max-width: 850px) {
+  .campus-layout { grid-template-columns: 100%; gap: 32px; }
+  #map { height: 300px; }
+  .hero { gap: 28px; }
+  .hero-art { margin: auto; }
+}
+@media (max-width: 480px) {
+  .hero .actions { flex-direction: row; }
+  .hero .button { padding: 12px; }
+  .map-link { margin: 0; font-size: 13px; }
+  .suggestions { gap: 5px; }
+  .suggestions button { padding: 4px 7px; }
+  .profile { gap: 8px; padding: 10px; }
+  #messages { padding: 10px; }
+  .mine:has(audio) { max-width: 100%; }
+}
